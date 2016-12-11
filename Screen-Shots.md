@@ -1,157 +1,196 @@
 # Screenshots
 
-## images/ss01.jpeg
+## Player Menu
+
+Control-Right Click to show they player's frame..
 
 [[images/ss01.jpeg]]
 
 
-## images/ss02.jpeg
+## Setting a default command for Control-Left Click on a Unit Frame
+
+You can set a default command to run whenever you Control-Left Click on a Unit Frame (Player/Party/NPC)
 
 [[images/ss02.jpeg]]
 
 
-## images/ss03.jpeg
+## Manage Character Specific Waypoints
 
 [[images/ss03.jpeg]]
 
 
-## images/ss04.jpeg
+## Instant Taxi
+
+Teleport to the flight master across the world.
 
 [[images/ss04.jpeg]]
 
 
-## images/ss05.jpeg
+## Instant Taxi -> Recent Destinations
+
+Quickly Return to places you've teleported to recently.
 
 [[images/ss05.jpeg]]
 
 
-## images/ss06.jpeg
+## NPC Tools
+
+Spawn NPC's at your location that you've previously saved in the NPC's dropdown menu.
 
 [[images/ss06.jpeg]]
 
+NOTE: You can forget the NPC if your list starts to get long.
 
-## images/ss07.jpeg
+## Quest Tools
+
+Manage Quests for you and your party members.
 
 [[images/ss07.jpeg]]
 
-
-## images/ss08.jpeg
-
+* Complete the quest
+* Force Remove it (not the same as abandon)
+* Force the quest on everyone in your party (not like sharing, everyone gets it no matter what)
+* Complete the quest for everyone in your party
 [[images/ss08.jpeg]]
+* Remove the quest from everyone in your party (not abandon, literally remove like the character never accepted it)
 
+## Summon Group
 
-## images/ss09.jpeg
+Teleport everyone in your group to your location.
 
 [[images/ss09.jpeg]]
 
 
-## images/ss10.jpeg
+## Spawn Guild Vault
+
+Spawn a guild vault that lasts for 5 minutes at your location.
 
 [[images/ss10.jpeg]]
 
 
-## images/ss11.jpeg
+## Instant Hearth
+
+Return to your hearthstone location.
+* Doesn't use your hearthstone cooldown
+* Hearthstone cooldown is ignored
 
 [[images/ss11.jpeg]]
 
 
-## images/ss12.jpeg
+## Recall
+
+Return to the last position you teleported from.
 
 [[images/ss12.jpeg]]
 
 
-## images/ss13.jpeg
+## Revive
+
+Revive your character to 100% all stats.
 
 [[images/ss13.jpeg]]
 
 
-## images/ss14.jpeg
+## Repair Items
+
+Repair the character's items.
 
 [[images/ss14.jpeg]]
 
 
-## images/ss15.jpeg
+## Stop Combat
+
+Clear combat from character.
 
 [[images/ss15.jpeg]]
 
 
-## images/ss16.jpeg
+## Party Member Menu
+
+### Appear At Target
+
+Teleport to the party member.
 
 [[images/ss16.jpeg]]
 
+### Summon to me
 
-## images/ss17.jpeg
+Teleport the party member to your location.
 
 [[images/ss17.jpeg]]
 
+### Instant Hearth
 
-## images/ss18.jpeg
+Hearth the character to their hearthstone location.
 
 [[images/ss18.jpeg]]
 
+### Return to previous location
 
-## images/ss19.jpeg
+Recall the party member to the last location the teleported from.
 
 [[images/ss19.jpeg]]
 
+### Revive
 
-## images/ss20.jpeg
+Revive the party member to 100% all stats.
 
 [[images/ss20.jpeg]]
 
+### Repair Items
 
-## images/ss21.jpeg
+Repair all of the party member's items.
 
 [[images/ss21.jpeg]]
 
+### Stop Combat
 
-## images/ss22.jpeg
+Clear combat from the party member.
 
 [[images/ss22.jpeg]]
 
+## NPC Menu
 
-## images/ss23.jpeg
+### Save NPC
+
+Save this NPC so you can spawn them later from the NPC Tools menu.
 
 [[images/ss23.jpeg]]
 
+### Waypoint NPC
 
-## images/ss24.jpeg
+Create a waypoint at this NPC so you can teleport to them later from the Waypoint menu.
 
 [[images/ss24.jpeg]]
 
+### Die
 
-## images/ss25.jpeg
+Kill the targeted NPC instantly (No loot, XP etc.)
 
 [[images/ss25.jpeg]]
 
+### Example: How to save an NPC and spawn
 
-## images/ss26.jpeg
+Control-Right Click on the NPC and choose "Save:"
 
 [[images/ss26.jpeg]]
 
-
-## images/ss27.jpeg
-
 [[images/ss27.jpeg]]
 
-
-## images/ss28.jpeg
+Control Right-Click your player frame and choose "NPC Tools -> NPC Name -> Spawn NPC"
 
 [[images/ss28.jpeg]]
 
-
-## images/ss29.jpeg
+NPC will spawn at your location facing the same direction as your character.
 
 [[images/ss29.jpeg]]
 
+## Carbonite Map Integration
 
-## images/ss30.jpeg
+Right-Click on the Carbonite Map.
 
 [[images/ss30.jpeg]]
 
-
-## images/ss31.jpeg
+Choose Teleport to instantly teleport to that location.
 
 [[images/ss31.jpeg]]
-
-
