@@ -127,7 +127,7 @@ Hearth the character to their hearthstone location.
 
 ### Return to previous location
 
-Recall the party member to the last location the teleported from.
+Recall the party member to the last location they teleported from.
 
 [[images/ss19.jpeg]]
 
